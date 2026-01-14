@@ -1,2 +1,2 @@
 # Hackarank-SQL-
-Hackarank SQL update
+Hackerrank SQL update
